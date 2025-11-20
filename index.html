@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brew & Bloom Café</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Page Loader / Intro Overlay -->
+  <div class="page-loader">
+    <div class="loader-logo">Brew & Bloom</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-logo">Brew & Bloom</div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <button class="nav-cta" onclick="window.location.href='reserve.html'">Reserve a Table</button>
+
+    <div class="nav-toggle">
+      <span></span><span></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Craft Coffee.<br />
+            Cozy Vibes.
+          </h1>
+          <p class="hero-subtitle">
+            A boutique café in the heart of the city, serving hand-roasted coffee,
+            fresh pastries, and unforgettable mornings.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn primary">View Signature Menu</a>
+            <a href="#visit" class="btn ghost">Find Us</a>
+          </div>
+          <div class="hero-badge">
+            <span>EST. 2018</span>
+            <span>Artisan Coffee • Fresh Bakes</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-card hero-card-main scroll-animate">
+            <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Latte Art" />
+            <div class="hero-card-info">
+              <h3>Signature Latte</h3>
+              <p>Caramel • Vanilla • Oat Milk</p>
+            </div>
+          </div>
+
+          <div class="hero-card hero-card-secondary scroll-animate delay-1">
+            <img src="https://images.pexels.com/photos/4109990/pexels-photo-4109990.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Cafe Interior" />
+            <div class="hero-card-info">
+              <h3>Warm Interiors</h3>
+              <p>Minimal • Cozy • Instagrammable</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <span>Scroll</span>
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="section-header">
+        <p class="eyebrow">Our Story</p>
+        <h2 class="section-title">Where every cup tells a story.</h2>
+        <p class="section-subtitle">
+          We believe coffee is more than a drink—it's a ritual, a pause, a moment.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text scroll-animate">
+          <p>
+            Brew & Bloom was born from a simple idea: create a space where
+            specialty coffee, artisan pastries, and heartfelt conversations come together.
+          </p>
+          <p>
+            From ethically sourced beans to in-house baked croissants, every detail is crafted
+            to make you feel at home. Whether you're here for a quick espresso shot or
+            a slow Sunday brunch, we’ve got the perfect corner for you.
+          </p>
+          <ul class="about-highlights">
+            <li>Single-origin beans roasted in small batches</li>
+            <li>Locally sourced ingredients and seasonal menus</li>
+            <li>Warm, intimate interiors perfect for work or dates</li>
+          </ul>
+        </div>
+
+        <div class="about-images">
+          <div class="about-img-card scroll-animate delay-1">
+            <img src="https://images.pexels.com/photos/2396220/pexels-photo-2396220.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Coffee beans" />
+          </div>
+          <div class="about-img-card about-img-floating scroll-animate delay-2">
+            <img src="https://images.pexels.com/photos/3736397/pexels-photo-3736397.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pastries" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu">
+      <div class="section-header">
+        <p class="eyebrow">Signature Menu</p>
+        <h2 class="section-title">Curated for coffee lovers & foodies.</h2>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-column scroll-animate">
+          <h3>Coffee</h3>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Velvet Latte</span>
+              <span class="menu-price">$4.50</span>
+            </div>
+            <p>Double espresso, steamed oat milk, caramel drizzle.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Midnight Mocha</span>
+              <span class="menu-price">$5.00</span>
+            </div>
+            <p>Dark chocolate, espresso, fresh cream, cocoa dust.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Cold Brew Citrus</span>
+              <span class="menu-price">$4.80</span>
+            </div>
+            <p>Slow-brewed coffee, orange zest, tonic water.</p>
+          </div>
+        </div>
+
+        <div class="menu-column scroll-animate delay-1">
+          <h3>Fresh Bakes</h3>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Almond Croissant</span>
+              <span class="menu-price">$3.80</span>
+            </div>
+            <p>Buttery layers filled with almond cream & flakes.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Berry Cheesecake</span>
+              <span class="menu-price">$5.20</span>
+            </div>
+            <p>Classic cream cheese topped with seasonal berries.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Choco Lava Cake</span>
+              <span class="menu-price">$4.90</span>
+            </div>
+            <p>Warm chocolate cake with molten center.</p>
+          </div>
+        </div>
+
+        <div class="menu-column scroll-animate delay-2">
+          <h3>Specials</h3>
+          <div class="menu-tag">New</div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Bloom Brunch Board</span>
+              <span class="menu-price">$14.00</span>
+            </div>
+            <p>Assorted pastries, fresh fruits, cheese, and dips.</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header">
+              <span>Honey Lavender Latte</span>
+              <span class="menu-price">$5.50</span>
+            </div>
+            <p>Floral notes with a touch of sweetness and cream.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE STRIP / PARALLAX FEEL -->
+    <section class="section image-strip">
+      <div class="image-strip-track">
+        <div class="image-strip-item scroll-animate">
+          <img src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Coffee pouring" />
+        </div>
+        <div class="image-strip-item scroll-animate delay-1">
+          <img src="https://images.pexels.com/photos/4109991/pexels-photo-4109991.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Cafe interior" />
+        </div>
+        <div class="image-strip-item scroll-animate delay-2">
+          <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Coffee and laptop" />
+        </div>
+        <div class="image-strip-item scroll-animate delay-3">
+          <img src="https://images.pexels.com/photos/239975/pexels-photo-239975.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Desserts" />
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY (with hover rotate / depth) -->
+    <section id="gallery" class="section gallery">
+      <div class="section-header">
+        <p class="eyebrow">Space & Atmosphere</p>
+        <h2 class="section-title">A café designed for moments.</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card scroll-animate">
+          <img src="https://images.pexels.com/photos/977882/pexels-photo-977882.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Corner seating" />
+          <div class="gallery-overlay">
+            <h3>Reading Corners</h3>
+            <p>Soft lighting and plant-filled corners.</p>
+          </div>
+        </div>
+        <div class="gallery-card scroll-animate delay-1">
+          <img src="https://images.pexels.com/photos/374147/pexels-photo-374147.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bar counter" />
+          <div class="gallery-overlay">
+            <h3>Bar Counter</h3>
+            <p>Watch your coffee crafted in front of you.</p>
+          </div>
+        </div>
+        <div class="gallery-card scroll-animate delay-2">
+          <img src="https://images.pexels.com/photos/3809140/pexels-photo-3809140.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Outdoor seating" />
+          <div class="gallery-overlay">
+            <h3>Outdoor Patio</h3>
+            <p>Perfect for sunsets, dates, and long talks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT / CONTACT -->
+    <section id="visit" class="section visit">
+      <div class="visit-card scroll-animate">
+        <div class="visit-info">
+          <p class="eyebrow">Visit Us</p>
+          <h2 class="section-title">Drop by for your next favorite coffee.</h2>
+          <p>
+            21 Bloom Street, Downtown<br />
+            Open daily: 8:00 AM – 10:00 PM
+          </p>
+
+          <div class="visit-details">
+            <div>
+              <h4>Contact</h4>
+              <p>+1 (555) 123-4567<br />hello@brewbloomcafe.com</p>
+            </div>
+            <div>
+              <h4>Follow</h4>
+              <p>@brewbloomcafe</p>
+            </div>
+          </div>
+
+          <button class="btn primary">Book a Table</button>
+        </div>
+
+        <div class="visit-map-placeholder scroll-animate delay-1">
+          <div class="map-overlay">Interactive Map Placeholder</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Brew & Bloom Café. Crafted with love.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reserve a Table | Brew & Bloom Café</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="reserve.css" />
+</head>
+<body>
+  <div class="reserve-container">
+    <h1 class="reserve-title">Reserve a Table</h1>
+    <p class="reserve-text">Book your favorite spot at Brew & Bloom Café. We look forward to serving you!</p>
+    <form class="reserve-form" id="reserveForm">
+      <div class="input-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="input-group">
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required />
+      </div>
+      <div class="input-group">
+        <label for="time">Time</label>
+        <input type="time" id="time" name="time" required />
+      </div>
+      <div class="input-group">
+        <label for="guests">No. of Guests</label>
+        <input type="number" id="guests" name="guests" min="1" max="12" required />
+      </div>
+      <button type="submit" class="reserve-btn">Reserve Now</button>
+      <div id="successMsg" class="success-message"></div>
+    </form>
+  </div>
+  <script src="reserve.js"></script>
+</body>
+</html>

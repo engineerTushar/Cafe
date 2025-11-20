@@ -1,0 +1,94 @@
+body {
+  background: radial-gradient(circle at top, #1e293b 0%, #020617 65%, #000000 100%);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #f9fafb;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reserve-container {
+  background: rgba(20, 24, 38, 0.93);
+  padding: 2.5rem 2.2rem 2rem;
+  border-radius: 22px;
+  box-shadow: 0 8px 40px #1e293b77;
+  max-width: 420px;
+  width: 100%;
+}
+
+.reserve-title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+.reserve-text {
+  text-align: center;
+  margin-bottom: 2.2rem;
+  font-size: 1.07rem;
+  color: #b5b6c5;
+}
+
+.reserve-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.34rem;
+}
+
+.input-group label {
+  font-size: 0.97rem;
+  color: #ffd884;
+  margin-bottom: 2px;
+}
+
+.input-group input {
+  padding: 0.65rem 0.7rem;
+  border-radius: 9px;
+  border: 1px solid #34405e;
+  font-size: 1rem;
+  background: #151a28;
+  color: #f9fafb;
+  outline: none;
+  transition: border-color 0.22s, background 0.18s;
+}
+
+.input-group input:focus {
+  border-color: #ff8300;
+  background: #232b3e;
+}
+
+.reserve-btn {
+  padding: 0.9rem 0;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #ff8300, #ffc04c);
+  color: #33353a;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-top: 0.4rem;
+  box-shadow: 0 0 14px #ff9d4c42;
+  cursor: pointer;
+  transition: background 0.22s, box-shadow 0.22s;
+}
+
+.reserve-btn:hover {
+  background: linear-gradient(120deg, #ffc04c, #ff8300);
+  box-shadow: 0 0 20px #ffd884aa;
+}
+
+.success-message {
+  font-size: 1rem;
+  color: #43ff7c;
+  text-align: center;
+  margin-top: 1rem;
+}
